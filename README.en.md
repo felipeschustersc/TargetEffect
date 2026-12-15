@@ -58,6 +58,7 @@ No change to the server, to `interface.u` or to any `.dat` or `.utx`: the ring i
    - The script keeps a copy as `l2.exe.bak`.
    - It changes nothing if the import is already there.
    - It also works on an `l2.exe` that already imports `ArmorGlow.dll`, `RankIcons.dll` and `PlayerFace.dll`.
+   - On the original `l2.exe`, whose last section (`.rsrc`) is read only, the script adds a new section (`.rimp`) for the import table.
    - Ship the changed `l2.exe` to your players together with the DLL: without it the game does not start.
 
 `TargetEffect.dll` can also be loaded by any DLL loader your client already has. No function needs to be called; the DLL only has to be loaded.
